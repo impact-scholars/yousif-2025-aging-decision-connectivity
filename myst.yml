@@ -1,0 +1,59 @@
+version: 1
+
+# Converted from Zenodo record 15126557 (https://zenodo.org/records/15126557).
+project:
+  id: isp-yousif-2025-aging-decision-connectivity
+  title: "Age-Related Modulation of Decision-Making Strategies And Functional Connectivity"
+  doi: 10.5281/zenodo.15126557
+  date: 2025-05-26
+  authors:
+  - name:
+      given: "Tuga Abdelkarim Ahmed"
+      family: "Yousif"
+    orcid: 0000-0001-5073-0106
+    affiliations:
+    - "Ankara Yıldırım Beyazıt University, Ankara, Turkey"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Shibani"
+      family: "Budhraja"
+    affiliations:
+    - "System3, Senior Data Scientist"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Saleha"
+      family: "Siddiqui"
+    affiliations:
+    - "Institute of Neurosciences of la Timone, Aix-Marseille University and CNRS, Marseille, France"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Nagashree"
+      family: "Sajjan"
+    affiliations:
+    - "Independent Researcher"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Zhenrui"
+      family: "Liao"
+    affiliations:
+    - "Specialised Foundation Doctor, University of Edinburgh/NHS Scotland"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Cognitive Aging"
+  - "Decision-Making Strategies"
+  - "Functional Connectivity"
+  github: https://github.com/impact-scholars/yousif-2025-aging-decision-connectivity
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/xVwwgU7mFF0?feature=shared
+  - file: "ISP2025-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/xVwwgU7mFF0?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
