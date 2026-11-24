@@ -1,6 +1,7 @@
 version: 1
 
-# Converted from Zenodo record 15126557 (https://zenodo.org/records/15126557).
+# Converted from Zenodo record 15126557 (https://zenodo.org/records/15126557): manuscript PDF,
+# public summary, CRediT sheet, figure and code.
 project:
   id: isp-yousif-2025-aging-decision-connectivity
   title: "Age-Related Modulation of Decision-Making Strategies And Functional Connectivity"
@@ -8,36 +9,28 @@ project:
   date: 2025-05-26
   authors:
   - name:
-      given: "Tuga Abdelkarim Ahmed"
-      family: "Yousif"
+      given: Tuga Abdelkarim Ahmed
+      family: Yousif
+      literal: Tuga Abdelkarim Ahmed Yousif
     orcid: 0000-0001-5073-0106
     affiliations:
-    - "Ankara Yıldırım Beyazıt University, Ankara, Turkey"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Shibani"
-      family: "Budhraja"
+    - Ankara Yıldırım Beyazıt University, Ankara, Turkey
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Shibani Budhraja
     affiliations:
-    - "System3, Senior Data Scientist"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Saleha"
-      family: "Siddiqui"
+    - System3, Senior Data Scientist
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Saleha Siddiqui
     affiliations:
-    - "Institute of Neurosciences of la Timone, Aix-Marseille University and CNRS, Marseille, France"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Nagashree"
-      family: "Sajjan"
+    - Institute of Neurosciences of la Timone, Aix-Marseille University and CNRS, Marseille, France
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Nagashree Sajjan
     affiliations:
-    - "Independent Researcher"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Zhenrui"
-      family: "Liao"
+    - Independent Researcher
+    roles: [Conceptualization, Investigation, Resources]
+  - name: Zhenrui Liao
     affiliations:
-    - "Specialised Foundation Doctor, University of Edinburgh/NHS Scotland"
-    # roles: from the CRediT sheet
+    - Specialised Foundation Doctor, University of Edinburgh/NHS Scotland
   keywords:
   - "Cognitive Aging"
   - "Decision-Making Strategies"
