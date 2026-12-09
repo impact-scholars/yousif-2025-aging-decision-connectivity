@@ -1,33 +1,51 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126557 (https://zenodo.org/records/15126557): manuscript PDF,
+# public summary, CRediT sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-yousif-2025-aging-decision-connectivity
+  title: "Age-Related Modulation of Decision-Making Strategies And Functional Connectivity"
+  doi: 10.5281/zenodo.15126557
+  date: 2025-05-26
+  authors:
+  - name:
+      given: Tuga Abdelkarim Ahmed
+      family: Yousif
+      literal: Tuga Abdelkarim Ahmed Yousif
+    orcid: 0000-0001-5073-0106
+    affiliations:
+    - Ankara Yıldırım Beyazıt University, Ankara, Turkey
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Shibani Budhraja
+    affiliations:
+    - System3, Senior Data Scientist
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Saleha Siddiqui
+    affiliations:
+    - Institute of Neurosciences of la Timone, Aix-Marseille University and CNRS, Marseille, France
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Nagashree Sajjan
+    affiliations:
+    - Independent Researcher
+    roles: [Conceptualization, Investigation, Resources]
+  - name: Zhenrui Liao
+    affiliations:
+    - Specialised Foundation Doctor, University of Edinburgh/NHS Scotland
+  keywords:
+  - "Cognitive Aging"
+  - "Decision-Making Strategies"
+  - "Functional Connectivity"
   github: https://github.com/impact-scholars/yousif-2025-aging-decision-connectivity
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/xVwwgU7mFF0?feature=shared
+  - file: "ISP2025-Code.zip"
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/xVwwgU7mFF0?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
